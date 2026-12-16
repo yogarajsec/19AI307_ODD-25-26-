@@ -19,11 +19,11 @@ To write a Java program that demonstrates the use of an Inner Class and how it c
 9. Stop the program.
 
 ## PROGRAM:
-
+```
 Program to implement a InnerClass using Java
 Developed by: YOGARAJ S
 RegisterNumber: 212223040248
-
+```
 ## SOURCE CODE:
 ```
 import java.util.Scanner;
